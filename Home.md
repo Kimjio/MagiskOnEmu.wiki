@@ -24,7 +24,7 @@ sh ~/magiskonemu/run.sh
 1. You will need **BSTweaker** tool to **Unlock** the instance. The **Unlock** seems like **Unlock bootloader** on actual devices. **Unlock** the instance by **Bluestacks Tweaker** to be able to apply **Magisk** to system. If you don't **Unlock** the instance you cannot modify any thing (include `ramdisk.img`, system partition) in instance even with built-in root access from **Bluestacks**
 > Or, change the root disk (`Root.vhd`) type from `Readonly` to `Normal` in the VM configuration file (*.bstk)
 
-2. Enable **Enable root access** on Instance settings > Device settings
+2. Enable **Enable root access** on *Instance settings* > *Device settings*
 
 3. Run Magisk installer script with root access
 
@@ -36,7 +36,7 @@ sh ~/magiskonemu/run.sh
 6. Go *Install Magisk into ramdisk* > *Direct install*
 - Select `/dev/block/sda1` partition in Partitions Table
 
-5. Disable **Enable root access** on Instance settings > Device settings
+5. Disable **Enable root access** on *Instance settings* > *Device settings*
 
 6. **Reboot** the **Bluestacks** instance, enjoy **Magisk**
 
