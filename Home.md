@@ -2,7 +2,7 @@
 1. Run this command on Termux app to clone Magisk installer script into Termux `~/magiskonemu` directory:
 ```
 pkg install git
-git clone http://github.com/huskydg/magiskonemu
+git clone http://github.com/kimjio/magiskonemu
 ```
 2. Run script:
   - **Live mode**: Run this command on Termux app to run Magisk installer script:
