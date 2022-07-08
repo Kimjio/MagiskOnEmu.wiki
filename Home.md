@@ -28,7 +28,12 @@ sh ~/magiskonemu/run.sh
 
 3. Run Magisk installer script with root access
 
-4. Go *Install/update Magisk* > Select Magisk build > *Install Magisk into ramdisk* > *Direct install*
+4. Go *Install/update Magisk*
+
+5. Select Magisk build
+> ⚠️ If you select Build as *Stable*, **select version 24.3.** After version **25.0**, there is a problem that the **Manager is deleted despite the same build.**
+
+6. Go *Install Magisk into ramdisk* > *Direct install*
 - Select `/dev/block/sda1` partition in Partitions Table
 
 5. Disable **Enable root access** on Instance settings > Device settings
