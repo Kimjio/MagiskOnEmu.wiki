@@ -1,4 +1,4 @@
-#### Termux
+## Termux
 1. Run this command on Termux app to clone Magisk installer script into Termux `~/magiskonemu` directory:
 ```
 pkg install git
@@ -11,7 +11,7 @@ sh ~/magiskonemu/run.sh
 ```
 
 
-### Install Magisk into Bluestacks
+## Install Zygisk Enabled Magisk on BlueStacks
 
 > ⚠️ If you have already run BlueStacks at least once, kill `BstkSVC.exe` so that you can directly change the VM configuration file (*.bstk).
 
